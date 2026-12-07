@@ -1,1 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Daehyun Kim (Ethan) — Engineering ePortfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --accent: #0f4c81;
+      --accent-soft: #eef4fa;
+    }
 
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 48px 24px 72px;
+    }
+
+    header {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 32px;
+      margin-bottom: 28px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+    }
+
+    .role {
+      margin: 0 0 14px;
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .summary {
+      margin: 0;
+      color: var(--muted);
+    }
+
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 32px;
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: 1.3rem;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .project {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 18px 20px;
+      margin-bottom: 16px;
+      background: #fcfdff;
+    }
+
+    .project:last-child {
+      margin-bottom: 0;
+    }
+
+    .project h3 {
+      margin: 0 0 6px;
+      font-size: 1.1rem;
+    }
+
+    .project p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Daehyun Kim (Ethan)</h1>
+      <p class="role">Embedded Systems &amp; Security Engineer | M.Eng. in Telecommunications &amp; Information Security (UVic)</p>
+      <p class="summary">
+        Experienced embedded firmware and wireless protocol engineer with a background in cellular modems,
+        low-power IoT metering, and secure firmware updates. Currently pursuing graduate studies in
+        Telecommunications and Information Security at the University of Victoria.
+      </p>
+    </header>
+
+    <section>
+      <h2>Featured Projects &amp; Engineering Highlights</h2>
+
+      <div class="project">
+        <h3>Secure FOTA &amp; Hardware Watchdog Architecture</h3>
+        <p>
+          Designed multi-key firmware over-the-air update workflows using inactive Flash bank staging alongside
+          heartbeat-supervised hardware watchdog recovery for remote monitoring devices.
+        </p>
+        <div class="tags">
+          <span class="tag">Embedded C</span>
+          <span class="tag">Flash Bank FOTA</span>
+          <span class="tag">Watchdog</span>
+          <span class="tag">Security</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>Low-Power Smart Metering &amp; LPWAN Connectivity</h3>
+        <p>
+          Developed bare-metal firmware for utility metering with quadrature flow state machines,
+          temperature-compensated serial timing, deep-sleep power optimization, and LoRaWAN / NB-IoT protocols.
+        </p>
+        <div class="tags">
+          <span class="tag">Bare-Metal C</span>
+          <span class="tag">MSP430</span>
+          <span class="tag">LoRaWAN</span>
+          <span class="tag">NB-IoT</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <h3>Cellular Protocol &amp; Diagnostics Engineering</h3>
+        <p>
+          Worked on cellular protocol software, internal circular-buffer diagnostics logging to non-volatile memory,
+          and protocol conformance validation across wireless generations.
+        </p>
+        <div class="tags">
+          <span class="tag">Cellular Protocols</span>
+          <span class="tag">Diagnostics</span>
+          <span class="tag">Conformance Testing</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education &amp; Credentials</h2>
+      <ul>
+        <li><strong>M.Eng. in Telecommunications &amp; Information Security</strong> — University of Victoria (In Progress)</li>
+        <li><strong>M.Eng.</strong> — Yonsei University</li>
+        <li><strong>Professional Licensure &amp; Standards</strong> — EGBC P.Eng. Competency-Based Assessment in progress; IoT standardization committee participation</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Links</h2>
+      <ul>
+        <li>GitHub Profile: <a href="https://github.com/kim-dae-hyun">github.com/kim-dae-hyun</a></li>
+        <li>Portfolio URL: <a href="https://kim-dae-hyun.github.io">kim-dae-hyun.github.io</a></li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
