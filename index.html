@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daehyun Kim (Ethan) — Engineering ePortfolio</title>
+  <title>Daehyun Kim (Ethan) — Embedded &amp; Security Engineering ePortfolio</title>
   <style>
     :root {
       --bg: #f8fafc;
@@ -13,6 +13,8 @@
       --border: #e2e8f0;
       --accent: #0f4c81;
       --accent-soft: #eef4fa;
+      --badge-bg: #f1f5f9;
+      --badge-text: #334155;
     }
 
     * { box-sizing: border-box; }
@@ -26,7 +28,7 @@
     }
 
     .container {
-      max-width: 880px;
+      max-width: 940px;
       margin: 0 auto;
       padding: 48px 24px 72px;
     }
@@ -53,8 +55,15 @@
     }
 
     .summary {
-      margin: 0;
+      margin: 0 0 16px;
       color: var(--muted);
+    }
+
+    .header-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.95rem;
     }
 
     section {
@@ -75,7 +84,7 @@
     .project {
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 18px 20px;
+      padding: 20px 22px;
       margin-bottom: 16px;
       background: #fcfdff;
     }
@@ -84,14 +93,41 @@
       margin-bottom: 0;
     }
 
+    .project-top {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10px;
+      margin-bottom: 8px;
+    }
+
     .project h3 {
-      margin: 0 0 6px;
-      font-size: 1.1rem;
+      margin: 0;
+      font-size: 1.12rem;
+    }
+
+    .project-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      font-size: 0.9rem;
     }
 
     .project p {
       margin: 0 0 12px;
       color: var(--muted);
+    }
+
+    .details {
+      margin: 0 0 14px;
+      padding-left: 18px;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .details li {
+      margin-bottom: 5px;
     }
 
     .tags {
@@ -109,19 +145,61 @@
       border-radius: 999px;
     }
 
-    ul {
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+    }
+
+    .tool-card {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px 18px;
+      background: #fcfdff;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .tool-card h3 {
+      margin: 0 0 6px;
+      font-size: 1.02rem;
+    }
+
+    .tool-card p {
+      margin: 0 0 12px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .tool-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.85rem;
+    }
+
+    .lang-badge {
+      background: var(--badge-bg);
+      color: var(--badge-text);
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-weight: 600;
+    }
+
+    ul.plain-list {
       margin: 0;
       padding-left: 20px;
     }
 
-    li {
+    ul.plain-list li {
       margin-bottom: 8px;
     }
 
     a {
       color: var(--accent);
       text-decoration: none;
-      font-weight: 500;
+      font-weight: 600;
     }
 
     a:hover {
@@ -133,73 +211,179 @@
   <div class="container">
     <header>
       <h1>Daehyun Kim (Ethan)</h1>
-      <p class="role">Embedded Systems &amp; Security Engineer | M.Eng. in Telecommunications &amp; Information Security (UVic)</p>
+      <p class="role">Embedded Firmware &amp; Security Systems Engineer | M.Eng. in Telecommunications &amp; Information Security (UVic)</p>
       <p class="summary">
-        Experienced embedded firmware and wireless protocol engineer with a background in cellular modems,
-        low-power IoT metering, and secure firmware updates. Currently pursuing graduate studies in
-        Telecommunications and Information Security at the University of Victoria.
+        Embedded software and wireless protocol engineer with deep hands-on experience in cellular modem diagnostics,
+        ultra-low-power MCU metering firmware, differential FOTA pipelines, and custom hardware/modem engineering utilities.
+        Currently pursuing graduate studies in Telecommunications and Information Security at the University of Victoria.
       </p>
+      <div class="header-links">
+        <a href="https://github.com/kim-dae-hyun" target="_blank" rel="noopener noreferrer">GitHub Profile →</a>
+        <a href="https://github.com/kim-dae-hyun?tab=repositories" target="_blank" rel="noopener noreferrer">All Repositories (11) →</a>
+      </div>
     </header>
 
     <section>
-      <h2>Featured Projects &amp; Engineering Highlights</h2>
+      <h2>Core Embedded Firmware &amp; Delta Update Systems</h2>
 
       <div class="project">
-        <h3>Secure FOTA &amp; Hardware Watchdog Architecture</h3>
+        <div class="project-top">
+          <h3>MSP430 Diffpackage (Generator &amp; Verifier)</h3>
+          <div class="project-links">
+            <a href="https://github.com/kim-dae-hyun/Pull-Push-Diffpackage-MCU" target="_blank" rel="noopener noreferrer">Generator Repo →</a>
+            <a href="https://github.com/kim-dae-hyun/MSP430_Diffpackage_Verifier" target="_blank" rel="noopener noreferrer">Verifier Repo →</a>
+          </div>
+        </div>
         <p>
-          Designed multi-key firmware over-the-air update workflows using inactive Flash bank staging alongside
-          heartbeat-supervised hardware watchdog recovery for remote monitoring devices.
+          End-to-end differential firmware update toolchain built for resource-constrained MSP430 microcontrollers to
+          minimize over-the-air payload size and ensure reliable firmware image reconstruction.
         </p>
+        <ul class="details">
+          <li><strong>Generator (Pull-Push-Diffpackage-MCU):</strong> Generates compact binary delta packages between baseline and target firmware images for low-bandwidth LPWAN/cellular delivery.</li>
+          <li><strong>Verifier (MSP430_Diffpackage_Verifier):</strong> Validates diff-package integrity, patch reconstruction accuracy, and boundary safety prior to deployment.</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">C++</span>
+          <span class="tag">MSP430</span>
+          <span class="tag">Delta FOTA</span>
+          <span class="tag">Firmware Verification</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-top">
+          <h3>MSP430 Smart Gas Meter Firmware</h3>
+          <div class="project-links">
+            <a href="https://github.com/kim-dae-hyun/MSP430_Gasmeter" target="_blank" rel="noopener noreferrer">Source Code →</a>
+          </div>
+        </div>
+        <p>
+          Bare-metal embedded firmware for commercial smart gas metering on TI MSP430 microcontrollers, engineered for
+          multi-year battery operation and accurate pulse-based flow measurement.
+        </p>
+        <ul class="details">
+          <li><strong>Flow Sensing State Machine:</strong> Decodes dual reed-switch signals as 2-bit states across a 4-state quadrature transition to count forward rotations and decrement reverse flow.</li>
+          <li><strong>Low-Power &amp; Reliability:</strong> Implements deep-sleep power management and hardware-level timing calibration for long-term field deployment.</li>
+        </ul>
         <div class="tags">
           <span class="tag">Embedded C</span>
-          <span class="tag">Flash Bank FOTA</span>
-          <span class="tag">Watchdog</span>
-          <span class="tag">Security</span>
+          <span class="tag">TI MSP430</span>
+          <span class="tag">Bare-Metal</span>
+          <span class="tag">Low-Power IoT</span>
         </div>
       </div>
+    </section>
+
+    <section>
+      <h2>Qualcomm Modem &amp; Diagnostics Utilities</h2>
 
       <div class="project">
-        <h3>Low-Power Smart Metering &amp; LPWAN Connectivity</h3>
-        <p>
-          Developed bare-metal firmware for utility metering with quadrature flow state machines,
-          temperature-compensated serial timing, deep-sleep power optimization, and LoRaWAN / NB-IoT protocols.
-        </p>
-        <div class="tags">
-          <span class="tag">Bare-Metal C</span>
-          <span class="tag">MSP430</span>
-          <span class="tag">LoRaWAN</span>
-          <span class="tag">NB-IoT</span>
+        <div class="project-top">
+          <h3>Qualcomm EFS Explorer Enhanced</h3>
+          <div class="project-links">
+            <a href="https://github.com/kim-dae-hyun/QCT_EFS_Explorer_Enhanced" target="_blank" rel="noopener noreferrer">Source Code →</a>
+          </div>
         </div>
-      </div>
-
-      <div class="project">
-        <h3>Cellular Protocol &amp; Diagnostics Engineering</h3>
         <p>
-          Worked on cellular protocol software, internal circular-buffer diagnostics logging to non-volatile memory,
-          and protocol conformance validation across wireless generations.
+          Enhanced Embedded File System (EFS) inspection and extraction utility designed to accelerate modem file-system
+          debugging, log retrieval, and configuration analysis.
         </p>
+        <ul class="details">
+          <li><strong>Key Capabilities:</strong> Supports recursive file search across EFS directories and bulk folder dumping to PC for offline diagnostics and root-cause analysis.</li>
+        </ul>
         <div class="tags">
-          <span class="tag">Cellular Protocols</span>
+          <span class="tag">C</span>
+          <span class="tag">Qualcomm Modem</span>
+          <span class="tag">EFS</span>
           <span class="tag">Diagnostics</span>
-          <span class="tag">Conformance Testing</span>
+        </div>
+      </div>
+
+      <div class="project">
+        <div class="project-top">
+          <h3>Qualcomm NV Browser</h3>
+          <div class="project-links">
+            <a href="https://github.com/kim-dae-hyun?tab=repositories" target="_blank" rel="noopener noreferrer">Repositories →</a>
+          </div>
+        </div>
+        <p>
+          Diagnostic utility for browsing, inspecting, and validating Qualcomm Non-Volatile (NV) configuration items
+          during cellular protocol bring-up, RF calibration checks, and field issue troubleshooting.
+        </p>
+        <div class="tags">
+          <span class="tag">Qualcomm</span>
+          <span class="tag">NV Items</span>
+          <span class="tag">Cellular Protocol</span>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Engineering &amp; Lab Automation Tools</h2>
+      <div class="tools-grid">
+        <div class="tool-card">
+          <div>
+            <h3>Oscilloscope</h3>
+            <p>Custom signal visualization and waveform inspection utility for hardware and embedded timing verification.</p>
+          </div>
+          <div class="tool-footer">
+            <span class="lang-badge">C++</span>
+            <a href="https://github.com/kim-dae-hyun/Osciloscope" target="_blank" rel="noopener noreferrer">View Repo →</a>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <div>
+            <h3>Serial Command Tool</h3>
+            <p>UART/serial communication utility for sending AT/diagnostic commands and capturing device logs.</p>
+          </div>
+          <div class="tool-footer">
+            <span class="lang-badge">Serial / AT</span>
+            <a href="https://github.com/kim-dae-hyun/Serial_Command_Tool" target="_blank" rel="noopener noreferrer">View Repo →</a>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <div>
+            <h3>HEX / TXT Converter</h3>
+            <p>Firmware image and hex/text format conversion utility supporting embedded build and memory inspection workflows.</p>
+          </div>
+          <div class="tool-footer">
+            <span class="lang-badge">C++</span>
+            <a href="https://github.com/kim-dae-hyun/HEX_TXT_Converter" target="_blank" rel="noopener noreferrer">View Repo →</a>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <div>
+            <h3>Base64 Codec</h3>
+            <p>Lightweight browser-based Base64 encoder/decoder utility for quick payload and protocol packet inspection.</p>
+          </div>
+          <div class="tool-footer">
+            <span class="lang-badge">HTML / JS</span>
+            <a href="https://github.com/kim-dae-hyun/Base64Codec" target="_blank" rel="noopener noreferrer">View Repo →</a>
+          </div>
+        </div>
+
+        <div class="tool-card">
+          <div>
+            <h3>Algorithm Solutions</h3>
+            <p>Data structures and algorithmic problem-solving implementations written in Python.</p>
+          </div>
+          <div class="tool-footer">
+            <span class="lang-badge">Python</span>
+            <a href="https://github.com/kim-dae-hyun/Algorithm" target="_blank" rel="noopener noreferrer">View Repo →</a>
+          </div>
         </div>
       </div>
     </section>
 
     <section>
       <h2>Education &amp; Credentials</h2>
-      <ul>
+      <ul class="plain-list">
         <li><strong>M.Eng. in Telecommunications &amp; Information Security</strong> — University of Victoria (In Progress)</li>
         <li><strong>M.Eng.</strong> — Yonsei University</li>
         <li><strong>Professional Licensure &amp; Standards</strong> — EGBC P.Eng. Competency-Based Assessment in progress; IoT standardization committee participation</li>
-      </ul>
-    </section>
-
-    <section>
-      <h2>Links</h2>
-      <ul>
-        <li>GitHub Profile: <a href="https://github.com/kim-dae-hyun">github.com/kim-dae-hyun</a></li>
-        <li>Portfolio URL: <a href="https://kim-dae-hyun.github.io">kim-dae-hyun.github.io</a></li>
       </ul>
     </section>
   </div>
