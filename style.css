@@ -235,6 +235,12 @@ h2 {
   gap: 20px;
 }
 
+.project-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px;
+}
+
 .project-image {
   margin: 0;
   min-width: 0;
@@ -251,21 +257,15 @@ h2 {
   cursor: zoom-in;
 }
 
+.project-image-pair img {
+  height: 180px;
+}
+
 .project-image figcaption {
   margin-top: 6px;
   color: var(--muted);
   font-size: 0.85rem;
   text-align: center;
-}
-
-.project-image-wide {
-  max-width: 480px;
-  margin: 14px auto 0;
-}
-
-.project-image-wide img {
-  height: auto;
-  max-height: 240px;
 }
 
 .project h3 {
@@ -449,6 +449,10 @@ a:hover {
 
 @media (max-width: 640px) {
   .project-content {
+    grid-template-columns: 1fr;
+  }
+
+  .project-pair {
     grid-template-columns: 1fr;
   }
 
