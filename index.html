@@ -3,230 +3,89 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Daehyun Kim (Ethan) — Embedded &amp; Security Engineering ePortfolio</title>
-  <style>
-    :root {
-      --bg: #f8fafc;
-      --surface: #ffffff;
-      --text: #0f172a;
-      --muted: #475569;
-      --border: #e2e8f0;
-      --accent: #0f4c81;
-      --accent-soft: #eef4fa;
-      --badge-bg: #f1f5f9;
-      --badge-text: #334155;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-    }
-
-    .container {
-      max-width: 940px;
-      margin: 0 auto;
-      padding: 48px 24px 72px;
-    }
-
-    header {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 32px;
-      margin-bottom: 28px;
-    }
-
-    h1 {
-      margin: 0 0 8px;
-      font-size: 2rem;
-      letter-spacing: -0.02em;
-    }
-
-    .role {
-      margin: 0 0 14px;
-      font-size: 1.05rem;
-      font-weight: 600;
-      color: var(--accent);
-    }
-
-    .summary {
-      margin: 0 0 16px;
-      color: var(--muted);
-    }
-
-    .header-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.95rem;
-    }
-
-    section {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 28px 32px;
-      margin-bottom: 24px;
-    }
-
-    h2 {
-      margin: 0 0 18px;
-      font-size: 1.3rem;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .project {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 20px 22px;
-      margin-bottom: 16px;
-      background: #fcfdff;
-    }
-
-    .project:last-child {
-      margin-bottom: 0;
-    }
-
-    .project-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 10px;
-      margin-bottom: 8px;
-    }
-
-    .project h3 {
-      margin: 0;
-      font-size: 1.12rem;
-    }
-
-    .project-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px;
-      font-size: 0.9rem;
-    }
-
-    .project p {
-      margin: 0 0 12px;
-      color: var(--muted);
-    }
-
-    .details {
-      margin: 0 0 14px;
-      padding-left: 18px;
-      color: var(--text);
-      font-size: 0.95rem;
-    }
-
-    .details li {
-      margin-bottom: 5px;
-    }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .tag {
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-size: 0.82rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
-    .tools-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-      gap: 14px;
-    }
-
-    .tool-card {
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 16px 18px;
-      background: #fcfdff;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .tool-card h3 {
-      margin: 0 0 6px;
-      font-size: 1.02rem;
-    }
-
-    .tool-card p {
-      margin: 0 0 12px;
-      font-size: 0.92rem;
-      color: var(--muted);
-    }
-
-    .tool-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.85rem;
-    }
-
-    .lang-badge {
-      background: var(--badge-bg);
-      color: var(--badge-text);
-      padding: 2px 8px;
-      border-radius: 6px;
-      font-weight: 600;
-    }
-
-    ul.plain-list {
-      margin: 0;
-      padding-left: 20px;
-    }
-
-    ul.plain-list li {
-      margin-bottom: 8px;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-  </style>
+  <title>Daehyun Kim (Ethan) — Engineering &amp; Security ePortfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <div class="container">
+    <nav class="top-nav">
+      <div class="nav-links">
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#tools">Tools</a>
+        <a href="#artifacts">Artifacts</a>
+        <a href="#reflection">Reflection</a>
+      </div>
+      <button id="theme-toggle" class="btn-outline" type="button" aria-label="Toggle color theme">
+        Dark Mode
+      </button>
+    </nav>
+
     <header>
       <h1>Daehyun Kim (Ethan)</h1>
-      <p class="role">Embedded Firmware &amp; Security Systems Engineer | M.Eng. in Telecommunications &amp; Information Security (UVic)</p>
+      <p class="role">Embedded Firmware &amp; Security Systems Engineer | M.Eng. Candidate in Telecommunications &amp; Information Security (UVic)</p>
+      <div class="purpose-box">
+        <strong>Work &amp; Life Purpose:</strong> Bridging low-level hardware and wireless protocol reliability with modern cybersecurity so connected devices remain trustworthy, resilient, and verifiable throughout their lifecycle.
+      </div>
       <p class="summary">
-        Embedded software and wireless protocol engineer with deep hands-on experience in cellular modem diagnostics,
-        ultra-low-power MCU metering firmware, differential FOTA pipelines, and custom hardware/modem engineering utilities.
-        Currently pursuing graduate studies in Telecommunications and Information Security at the University of Victoria.
+        Embedded software and wireless protocol engineer with hands-on experience in cellular modem diagnostics,
+        ultra-low-power MCU metering firmware, differential FOTA pipelines, and custom engineering tools. Currently advancing
+        graduate studies in Telecommunications and Information Security at the University of Victoria.
       </p>
       <div class="header-links">
         <a href="https://github.com/kim-dae-hyun" target="_blank" rel="noopener noreferrer">GitHub Profile →</a>
-        <a href="https://github.com/kim-dae-hyun?tab=repositories" target="_blank" rel="noopener noreferrer">All Repositories (11) →</a>
+        <a href="https://github.com/kim-dae-hyun?tab=repositories" target="_blank" rel="noopener noreferrer">All Repositories →</a>
       </div>
     </header>
 
-    <section>
-      <h2>Core Embedded Firmware &amp; Delta Update Systems</h2>
+    <section id="about">
+      <h2>About Me: Background, Experience &amp; Activities</h2>
+      <div class="grid-2">
+        <div class="info-card">
+          <h3>Education</h3>
+          <ul class="plain-list">
+            <li><strong>M.Eng. in Telecommunications &amp; Information Security</strong> — University of Victoria (In Progress)</li>
+            <li><strong>M.Eng.</strong> — Yonsei University</li>
+          </ul>
+        </div>
 
-      <div class="project">
+        <div class="info-card">
+          <h3>Employment History &amp; Licensure</h3>
+          <ul class="plain-list">
+            <li>Embedded firmware &amp; wireless protocol engineering across cellular modems, residential energy/utility metering systems, and automotive/IoT devices</li>
+            <li>EGBC P.Eng. Competency-Based Assessment in progress</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Extracurricular &amp; Standardization</h3>
+          <ul class="plain-list">
+            <li>Technical committee member for IoT standardization (ICT standardization committee)</li>
+            <li>[Add graduate student club, lab seminar, or campus event participation]</li>
+          </ul>
+        </div>
+
+        <div class="info-card">
+          <h3>Volunteer Experience</h3>
+          <ul class="plain-list">
+            <li>[Add volunteer role, organization, timeframe, and contribution]</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="section-header">
+        <h2>Industry &amp; Academic Projects</h2>
+        <div class="filter-group" role="group" aria-label="Filter projects by category">
+          <button class="filter-btn active" data-filter="all" type="button">All</button>
+          <button class="filter-btn" data-filter="embedded" type="button">Embedded / FOTA</button>
+          <button class="filter-btn" data-filter="modem" type="button">Qualcomm Modem</button>
+          <button class="filter-btn" data-filter="academic" type="button">Academic / Security</button>
+        </div>
+      </div>
+
+      <article class="project" data-category="embedded">
         <div class="project-top">
           <h3>MSP430 Diffpackage (Generator &amp; Verifier)</h3>
           <div class="project-links">
@@ -234,97 +93,87 @@
             <a href="https://github.com/kim-dae-hyun/MSP430_Diffpackage_Verifier" target="_blank" rel="noopener noreferrer">Verifier Repo →</a>
           </div>
         </div>
-        <p>
-          End-to-end differential firmware update toolchain built for resource-constrained MSP430 microcontrollers to
-          minimize over-the-air payload size and ensure reliable firmware image reconstruction.
-        </p>
         <ul class="details">
-          <li><strong>Generator (Pull-Push-Diffpackage-MCU):</strong> Generates compact binary delta packages between baseline and target firmware images for low-bandwidth LPWAN/cellular delivery.</li>
-          <li><strong>Verifier (MSP430_Diffpackage_Verifier):</strong> Validates diff-package integrity, patch reconstruction accuracy, and boundary safety prior to deployment.</li>
+          <li><strong>Objective:</strong> Minimize firmware update payload size and verify patch integrity for memory-constrained MSP430 microcontrollers.</li>
+          <li><strong>Process &amp; Implementation:</strong> Engineered C++ differential package generation and pre/post-apply verification routines across baseline and target firmware images.</li>
+          <li><strong>Outcome &amp; Capability Gained:</strong> Strengthened practical expertise in binary diff/patch algorithms, memory boundary safety, and resilient FOTA delivery.</li>
         </ul>
         <div class="tags">
           <span class="tag">C++</span>
           <span class="tag">MSP430</span>
           <span class="tag">Delta FOTA</span>
-          <span class="tag">Firmware Verification</span>
+          <span class="tag">Verification</span>
         </div>
-      </div>
+      </article>
 
-      <div class="project">
+      <article class="project" data-category="embedded">
         <div class="project-top">
           <h3>MSP430 Smart Gas Meter Firmware</h3>
           <div class="project-links">
             <a href="https://github.com/kim-dae-hyun/MSP430_Gasmeter" target="_blank" rel="noopener noreferrer">Source Code →</a>
           </div>
         </div>
-        <p>
-          Bare-metal embedded firmware for commercial smart gas metering on TI MSP430 microcontrollers, engineered for
-          multi-year battery operation and accurate pulse-based flow measurement.
-        </p>
         <ul class="details">
-          <li><strong>Flow Sensing State Machine:</strong> Decodes dual reed-switch signals as 2-bit states across a 4-state quadrature transition to count forward rotations and decrement reverse flow.</li>
-          <li><strong>Low-Power &amp; Reliability:</strong> Implements deep-sleep power management and hardware-level timing calibration for long-term field deployment.</li>
+          <li><strong>Objective:</strong> Achieve accurate bidirectional flow measurement and multi-year battery life on TI MSP430 hardware.</li>
+          <li><strong>Process &amp; Implementation:</strong> Built bare-metal firmware converting dual reed-switch inputs into a 2-bit quadrature state machine (counting +1 on full forward cycles and -1 on reverse rotation) with deep-sleep power control.</li>
+          <li><strong>Outcome &amp; Capability Gained:</strong> Deepened hardware-level state-machine design, timing calibration, and ultra-low-power optimization discipline.</li>
         </ul>
         <div class="tags">
           <span class="tag">Embedded C</span>
           <span class="tag">TI MSP430</span>
-          <span class="tag">Bare-Metal</span>
+          <span class="tag">Quadrature State Machine</span>
           <span class="tag">Low-Power IoT</span>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <section>
-      <h2>Qualcomm Modem &amp; Diagnostics Utilities</h2>
-
-      <div class="project">
+      <article class="project" data-category="modem">
         <div class="project-top">
-          <h3>Qualcomm EFS Explorer Enhanced</h3>
+          <h3>Qualcomm EFS Explorer Enhanced &amp; NV Browser</h3>
           <div class="project-links">
-            <a href="https://github.com/kim-dae-hyun/QCT_EFS_Explorer_Enhanced" target="_blank" rel="noopener noreferrer">Source Code →</a>
+            <a href="https://github.com/kim-dae-hyun/QCT_EFS_Explorer_Enhanced" target="_blank" rel="noopener noreferrer">EFS Explorer Repo →</a>
+            <a href="https://github.com/kim-dae-hyun?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub Repos →</a>
           </div>
         </div>
-        <p>
-          Enhanced Embedded File System (EFS) inspection and extraction utility designed to accelerate modem file-system
-          debugging, log retrieval, and configuration analysis.
-        </p>
         <ul class="details">
-          <li><strong>Key Capabilities:</strong> Supports recursive file search across EFS directories and bulk folder dumping to PC for offline diagnostics and root-cause analysis.</li>
+          <li><strong>Objective:</strong> Accelerate cellular modem file-system (EFS) traversal, folder extraction, and Non-Volatile (NV) configuration inspection during debugging.</li>
+          <li><strong>Process &amp; Implementation:</strong> Built enhanced EFS search and bulk PC folder dump features alongside NV diagnostic inspection workflows.</li>
+          <li><strong>Outcome &amp; Capability Gained:</strong> Improved diagnostic tooling automation and deepened understanding of modem storage structures and protocol configuration states.</li>
         </ul>
         <div class="tags">
           <span class="tag">C</span>
           <span class="tag">Qualcomm Modem</span>
-          <span class="tag">EFS</span>
+          <span class="tag">EFS &amp; NV</span>
           <span class="tag">Diagnostics</span>
         </div>
-      </div>
+      </article>
 
-      <div class="project">
+      <article class="project" data-category="academic">
         <div class="project-top">
-          <h3>Qualcomm NV Browser</h3>
+          <h3>Graduate Security &amp; Communications Research (UVic MTIS)</h3>
           <div class="project-links">
-            <a href="https://github.com/kim-dae-hyun?tab=repositories" target="_blank" rel="noopener noreferrer">Repositories →</a>
+            <a href="#artifacts">View Artifacts ↓</a>
           </div>
         </div>
-        <p>
-          Diagnostic utility for browsing, inspecting, and validating Qualcomm Non-Volatile (NV) configuration items
-          during cellular protocol bring-up, RF calibration checks, and field issue troubleshooting.
-        </p>
+        <ul class="details">
+          <li><strong>Objective:</strong> Integrate prior embedded/wireless industry experience with network security, intrusion detection, and communication systems modeling.</li>
+          <li><strong>Process &amp; Implementation:</strong> Conducted literature analysis, research poster presentation, and quantitative modeling in graduate coursework.</li>
+          <li><strong>Outcome &amp; Capability Gained:</strong> Developed formal threat-analysis habits and structured academic communication skills.</li>
+        </ul>
         <div class="tags">
-          <span class="tag">Qualcomm</span>
-          <span class="tag">NV Items</span>
-          <span class="tag">Cellular Protocol</span>
+          <span class="tag">Network Security</span>
+          <span class="tag">Telecommunications</span>
+          <span class="tag">Graduate Research</span>
         </div>
-      </div>
+      </article>
     </section>
 
-    <section>
-      <h2>Engineering &amp; Lab Automation Tools</h2>
+    <section id="tools">
+      <h2>Engineering &amp; Lab Automation Utilities</h2>
       <div class="tools-grid">
         <div class="tool-card">
           <div>
             <h3>Oscilloscope</h3>
-            <p>Custom signal visualization and waveform inspection utility for hardware and embedded timing verification.</p>
+            <p>Signal visualization and waveform inspection utility for hardware and embedded timing verification.</p>
           </div>
           <div class="tool-footer">
             <span class="lang-badge">C++</span>
@@ -346,7 +195,7 @@
         <div class="tool-card">
           <div>
             <h3>HEX / TXT Converter</h3>
-            <p>Firmware image and hex/text format conversion utility supporting embedded build and memory inspection workflows.</p>
+            <p>Firmware image and hex/text format conversion tool supporting build and memory inspection workflows.</p>
           </div>
           <div class="tool-footer">
             <span class="lang-badge">C++</span>
@@ -378,14 +227,68 @@
       </div>
     </section>
 
-    <section>
-      <h2>Education &amp; Credentials</h2>
-      <ul class="plain-list">
-        <li><strong>M.Eng. in Telecommunications &amp; Information Security</strong> — University of Victoria (In Progress)</li>
-        <li><strong>M.Eng.</strong> — Yonsei University</li>
-        <li><strong>Professional Licensure &amp; Standards</strong> — EGBC P.Eng. Competency-Based Assessment in progress; IoT standardization committee participation</li>
+    <section id="artifacts">
+      <h2>Artifacts &amp; Visual Evidence</h2>
+      <p class="section-note">Click any visual artifact below to inspect it in full view, or open the linked source repositories.</p>
+
+      <div class="artifacts-grid">
+        <!-- 사진 파일을 assets/ 폴더에 넣은 뒤 아래 예시처럼 img src 경로를 연결하세요 -->
+        <figure class="artifact-fig">
+          <img
+            class="zoomable"
+            src="assets/sample-architecture.png"
+            alt="MSP430 Diffpackage Generator and Verifier Architecture Diagram"
+            onerror="this.closest('.artifact-fig').classList.add('img-placeholder')"
+          />
+          <figcaption>
+            <strong>Artifact 1:</strong> MSP430 Diffpackage Generator &amp; Verifier workflow diagram
+            (Place your image at <code>assets/sample-architecture.png</code>)
+          </figcaption>
+        </figure>
+
+        <figure class="artifact-fig">
+          <img
+            class="zoomable"
+            src="assets/sample-efs-tool.png"
+            alt="Qualcomm EFS Explorer Enhanced Tool Screenshot"
+            onerror="this.closest('.artifact-fig').classList.add('img-placeholder')"
+          />
+          <figcaption>
+            <strong>Artifact 2:</strong> Qualcomm EFS Explorer Enhanced file search &amp; PC dump capture
+            (Place your image at <code>assets/sample-efs-tool.png</code>)
+          </figcaption>
+        </figure>
+      </div>
+
+      <ul class="plain-list" style="margin-top: 16px;">
+        <li><strong>Academic Poster / Reports:</strong> [Link your UVic research poster PDF, presentation slides, or lab report here]</li>
+        <li><strong>Source Repositories:</strong> All 11 repositories available on <a href="https://github.com/kim-dae-hyun?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a>.</li>
       </ul>
     </section>
+
+    <section id="reflection">
+      <h2>Reflection &amp; Learning Process</h2>
+      <p>
+        Returning to graduate study in Telecommunications and Information Security at UVic after years of hands-on embedded
+        and wireless protocol engineering has transformed how I evaluate system dependability. In industry, my primary focus
+        centered on functional correctness, real-time timing constraints, and fault recovery under field conditions.
+        Through graduate coursework and research analysis, I have learned to pair low-level implementation knowledge with
+        systematic threat modeling, formal analytical reasoning, and clear technical communication.
+      </p>
+      <p style="margin-bottom: 0;">
+        <strong>Key Lessons Learned:</strong> Reliable engineering requires both empirical verification at the hardware/protocol
+        layer and disciplined reflection on security assumptions, edge cases, and maintainability.
+      </p>
+    </section>
   </div>
+
+  <!-- 이미지 클릭 확대 모달 -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close image preview">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
