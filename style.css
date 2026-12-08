@@ -228,6 +228,46 @@ h2 {
   margin-bottom: 8px;
 }
 
+.project-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(200px, 30%);
+  align-items: start;
+  gap: 20px;
+}
+
+.project-image {
+  margin: 0;
+  min-width: 0;
+}
+
+.project-image img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+  cursor: zoom-in;
+}
+
+.project-image figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.project-image-wide {
+  max-width: 480px;
+  margin: 14px auto 0;
+}
+
+.project-image-wide img {
+  height: auto;
+  max-height: 240px;
+}
+
 .project h3 {
   margin: 0;
   font-size: 1.15rem;
@@ -405,4 +445,15 @@ a:hover {
   color: #ffffff;
   font-size: 2rem;
   cursor: pointer;
+}
+
+@media (max-width: 640px) {
+  .project-content {
+    grid-template-columns: 1fr;
+  }
+
+  .project-image img {
+    height: auto;
+    max-height: 280px;
+  }
 }
