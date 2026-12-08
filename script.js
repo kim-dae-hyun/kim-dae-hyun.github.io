@@ -2,11 +2,10 @@ document.addEventListener("DOMContentLoaded", () => {
   // 1. Dark / Light Theme Toggle
   const themeToggle = document.getElementById("theme-toggle");
   const savedTheme = localStorage.getItem("portfolio-theme");
+  const isDark = savedTheme !== "light";
 
-  if (savedTheme === "dark") {
-    document.body.classList.add("dark");
-    themeToggle.textContent = "Light Mode";
-  }
+  document.body.classList.toggle("dark", isDark);
+  themeToggle.textContent = isDark ? "Light Mode" : "Dark Mode";
 
   themeToggle.addEventListener("click", () => {
     const isDark = document.body.classList.toggle("dark");
