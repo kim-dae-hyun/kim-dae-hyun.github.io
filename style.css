@@ -262,6 +262,34 @@ h2 {
   height: 180px;
 }
 
+.project-video-thumbnail {
+  position: relative;
+  display: block;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.project-video-thumbnail::after {
+  content: "▶";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 48px;
+  height: 48px;
+  place-items: center;
+  padding-left: 3px;
+  border-radius: 50%;
+  background: rgb(0 0 0 / 72%);
+  color: #fff;
+  font-size: 1.2rem;
+  transform: translate(-50%, -50%);
+}
+
+.project-video-thumbnail img {
+  cursor: pointer;
+}
+
 .project-image figcaption {
   margin-top: 6px;
   color: var(--muted);
