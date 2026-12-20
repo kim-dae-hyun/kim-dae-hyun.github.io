@@ -94,6 +94,49 @@ header {
   margin-bottom: 24px;
 }
 
+.header-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 270px;
+  align-items: start;
+  gap: 34px;
+}
+
+.header-copy {
+  min-width: 0;
+}
+
+.profile-card {
+  margin: 0;
+  overflow: hidden;
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.profile-photo {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 91% center;
+}
+
+.profile-card figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 14px 14px;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+
+.profile-card figcaption strong {
+  color: var(--text);
+  font-size: 0.9rem;
+}
+
 h1 {
   margin: 0 0 8px;
   font-size: 2.05rem;
@@ -126,6 +169,17 @@ h1 {
   flex-wrap: wrap;
   gap: 16px;
   font-size: 0.95rem;
+}
+
+@media (max-width: 760px) {
+  .header-layout {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .profile-card {
+    width: min(100%, 340px);
+  }
 }
 
 section {
